@@ -99,6 +99,13 @@ jobs:
         Write-Host "  dualsense-mod.dll from $modDll"
         Write-Host "  dualsensitive-service.exe from $svcExe"
 
+
+    - name: Upload my DLL
+      uses: actions/upload-artifact@v4
+      with:
+        name: MyDLL
+        path: installer/files/dualsense-mod.dll
+
     - name: Checkout o-negative
       uses: actions/checkout@v3
       with:

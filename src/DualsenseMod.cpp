@@ -104,18 +104,14 @@ void InitTriggerSettings() {
         {
             "Plasma Cutter",
             {
-                .L2 = new TriggerSetting (
-                        TriggerProfile::Choppy, {}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting(TriggerProfile::Soft, {})
             }
         },
         {
             "Flamethrower",
             {
-                .L2 = new TriggerSetting (
-                        TriggerMode::Rigid, {}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                         TriggerProfile::Galloping,
                         {2, 9, 1, 2, 80}
@@ -125,9 +121,7 @@ void InitTriggerSettings() {
         {
             "Pulse Rifle",
             {
-                .L2 = new TriggerSetting (
-                        TriggerMode::Rigid, {}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                         TriggerProfile::MultiplePositionVibration,
                         {14, 0, 1, 2, 3, 4, 5, 6, 7, 7, 8}
@@ -137,9 +131,7 @@ void InitTriggerSettings() {
         {
             "Force Gun",
             {
-                .L2 = new TriggerSetting (
-                        TriggerProfile::Choppy, {}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                         TriggerProfile::Bow,
                         {0, 4, 8, 8}
@@ -149,10 +141,7 @@ void InitTriggerSettings() {
         {
             "Line Gun",
             {
-                .L2 = new TriggerSetting (
-                        TriggerMode::Rigid_A,
-                        {60, 71, 56, 128, 195, 210, 255}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                     TriggerProfile::SlopeFeedback,
                     {0, 8, 8, 1}
@@ -162,10 +151,7 @@ void InitTriggerSettings() {
         {
             "Ripper",
             {
-                .L2 = new TriggerSetting (
-                        TriggerProfile::Machine,
-                        {1, 8, 3, 3, 184, 0}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                         TriggerMode::Pulse_B,
                         {238, 215, 66, 120, 43, 160, 215}
@@ -175,10 +161,7 @@ void InitTriggerSettings() {
         {
             "RipperWithSaw",
             {
-                .L2 = new TriggerSetting (
-                        TriggerProfile::Machine,
-                        {1, 9, 7, 7, 75, 0}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                         TriggerMode::Pulse_B,
                         {238, 215, 66, 120, 43, 160, 215}
@@ -188,10 +171,7 @@ void InitTriggerSettings() {
         {
             "Contact Beam",
             {
-                .L2 = new TriggerSetting (
-                        TriggerProfile::Machine,
-                        {7, 9, 0, 1, 8, 1}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                         TriggerProfile::Galloping,
                         {1, 3, 1, 6, 40}
@@ -201,10 +181,7 @@ void InitTriggerSettings() {
         {
             "ContactBeamActive",
             {
-                .L2 = new TriggerSetting (
-                        TriggerProfile::Machine,
-                        {7, 9, 0, 1, 8, 1}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                         TriggerMode::Pulse_B,
                         {109, 54, 66, 80, 43, 80, 80}
@@ -214,9 +191,7 @@ void InitTriggerSettings() {
         {
             "Hand Cannon",
             {
-                .L2 = new TriggerSetting (
-                    TriggerProfile::Resistance, {8,1}
-                ),
+                .L2 = new TriggerSetting (TriggerProfile::Normal, {}),
                 .R2 = new TriggerSetting (
                     TriggerProfile::Resistance, {2, 1}
                 ),
